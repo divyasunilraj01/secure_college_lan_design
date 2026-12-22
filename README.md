@@ -183,7 +183,6 @@ Firewall architecture and policy design, ACL design with least privilege, high a
 .
 ├── README.md
 └── docs/
-    ├── topology.png
     └── level3-floor-plan.png
 ```
 
