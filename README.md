@@ -21,7 +21,7 @@ The design covers Layers 1 to 3 and combines brownfield (reusing existing equipm
 
 ## Architecture
 
-![Topology](docs/topology.png)
+
 <!-- TODO: add a sanitised topology diagram to docs/topology.png, or delete this image line -->
 
 **Extended star with a collapsed backbone**
